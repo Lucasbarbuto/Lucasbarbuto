@@ -15,6 +15,7 @@
 - **Práctica Profesional Supervisada**, Laboratorio de Metrología, UNLP (mayo 2026 a la actualidad). Apoyo a la acreditación bajo ISO/IEC 17025, liderando el eje de trazabilidad metrológica e incertidumbre de medición, con análisis de brechas y redacción de procedimientos.
 
 ### ● Cursos / Herramientas
+- **Energías renovables**, Fundación YPF (octubre 2026), [certificado](https://github.com/Lucasbarbuto/portfolio/blob/main/certificaciones/energias-renovables-fundacion-ypf.pdf)
 - **IA Aplicada a la Industria** — ITBA (desde agosto 2026) — *en curso*
 - **Claude 101** — Anthropic Academy (agosto 2026) — [certificado](https://github.com/Lucasbarbuto/portfolio/blob/main/certificaciones/claude-101-anthropic.pdf)
 - **Lean Six Sigma Green Belt** — UTN FRBA (desde julio 2026) — *en curso*
